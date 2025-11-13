@@ -1,6 +1,6 @@
 This code is for the paper "DPRM: A Dual Implicit Process Reward Model in Multi-Hop Question Answering".
 
-The datasets can be downloded from huggingface.  
+The datasets can be downloded from huggingface. (https://huggingface.co/datasets/rmanluo/RoG-webqsp; https://huggingface.co/datasets/rmanluo/RoG-cwq) 
 
 ## Try DPRM
 
